@@ -54,7 +54,7 @@ Protected **TransferInProgress** As Boolean
     For [[FTPClientSockets|FTPClientSocket]], the username to be sent to the remote server. For [[FTPServerSockets|FTPServerSocket]], this property represents the username sent by the remote client.
 
 
-### Methods
+### Class Methods
 Protected Sub **Close()**
   Closes the socket.
 
@@ -84,3 +84,61 @@ Protected Sub **FTPLog(LogLine As String)**
 
 Protected Sub **Listen()**
   Listens for connections to the control connection. [[FTPServerSockets|FTPServerSocket]] only (See FTPSocket.Connect for [[FTPClientSockets|FTPClientSocket]].)
+
+Protected Function **Read()** As String
+  Reads the entire contents of the control connection's buffer.
+
+Protected Function **ReadData()** As String
+  Reads the entire contents of the data connection's buffer.
+
+Private Sub **SendCompleteHandler(Sender As TCPSocket, UserAborted As Boolean)**
+  Handles the FTPSocket.DataSocket.SendComplete event.
+
+Private Function **SendProgressHandler(Sender As TCPSocket, BytesSent As Integer, BytesLeft As Integer)** As Boolean
+  Handles the FTPSocket.DataSocket.SendProgress event.
+
+Protected Sub **write(Command As String)**
+  Writes the Command to the control connection.
+
+Protected Sub **WriteData(Data As String)**
+  Writes the Data to the data connection.
+
+## Class Shared Methods
+Protected Function **ChildOfParent(Child As FolderItem, Parent As FolderItem)** As Boolean
+  Returns True if the Child folderitem is under the Parent folderitem directory.
+
+Protected Function **CRLF()** As String
+  Returns an ASCII carriage return and linefeed (FTP's EOL)
+
+Function **FTPCodeToMessage(Code As Integer)** As String
+  Returns the human-readable message associated with the specified FTP response code.
+
+Protected Function **IPv4_to_PASV(IPv4 As String, Port As Integer)** As String
+  Converts an IPv4 dotted notation address and port number (e.g. 192.168.1.1:21) into FTP notation (e.g. 192,168,1,1,0,21)
+
+Protected Function **PASV_to_IPv4(PASVParams As String)** As String
+  Converts an FTP notation IP address and port number (e.g. 192,168,1,1,0,21) into dotted IP notation (e.g. 192.168.1.1:21)
+
+Protected Function **PathDecode(Path As String)** As String
+  Decodes embedded special-meaning characters in file paths.
+
+Protected Function **PathEncode(Path As String)** As String
+  Encodes embedded special-meaning characters in file paths.
+
+Private Function **SocketErrorMessage(Sender As SocketCore) As String
+  Returns a human-readable message corresponding to the LastErrorCode of the passed SocketCore subclass.
+
+## Structures
+Structure **FTPListEntry**
+  Contains information parsed from a LIST command result.
+
+Protected Structure **FTPVerb**
+  Contains the Verb and arguments of a single FTP command.
+
+## Constants
+Const **ASCIIMode** = 2
+Const **BinaryMode** = 1
+Const **EBCDICMode** = 4
+Protected Const **FTPVersion** = 0.1
+Const **LocalMode** = 3
+Const **PortalMode** = -1
