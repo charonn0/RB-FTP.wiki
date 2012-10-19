@@ -8,42 +8,42 @@ The [FTPClientSocket](https://github.com/charonn0/RB-FTP/blob/master/FTP%20Socke
   Like STOR, but appending the data at the current file pointer.
 
 **CDUP()**
-  Changes to the remote parent directory (same as CWD("..") )
+  Changes to the remote parent directory (same as CWD(".."))
 
-**Close()
+**Close()**
   Closes the control connection.
 
-**Connect()
+**Connect()**
   Connects the FTPClientSocket to a remote server.
 
-**CWD()
+**CWD()**
   Sets FTPClient.CurrentDirectory to the current remote working directory.
 
-**DELE(RemoteFileName As String)
+**DELE(RemoteFileName As String)**
   Deletes the specified remote file.
 
-Protected **DoVerb(Verb As String, Params As String = "")
+Protected **DoVerb(Verb As String, Params As String = "")**
   Used by the Verb methods.
 
-**FEAT()
+**FEAT()**
   Requests the server features list from the remote server.
 
-Private **InsertVerb(Verb As String, Params As String = "")
+Private **InsertVerb(Verb As String, Params As String = "")**
   Like DoVerb, but bypassing the PendingVerbs() list.
 
-**List(TargetDirectory As String = "")
+**List(TargetDirectory As String = "")**
   Retrieves a directory listing for the specified directory or the CWD if no directory is specified.
 
-**MDTM(RemoteFileName As String)
+**MDTM(RemoteFileName As String)**
   Retrieves the modification time of the specified remote file.
 
-**MKD(NewDirectoryName As String)
+**MKD(NewDirectoryName As String)**
   Create a new directory relative to the CWD.
 
-**NLST(TargetDirectory As String = "")
+**NLST(TargetDirectory As String = "")**
   Like LIST, but for file names only.
 
-**NOOP()
+**NOOP()**
   No-operation. This verb does nothing but keep the connection alive.
 
 Private **ParseResponse(Data As String)**
