@@ -10,14 +10,14 @@ that handles protocol layer stuff via the DataAvailable event and Write, WriteDa
 Read, and ReadData methods.
 
 ### Properties
-**Anonymous **As Boolean
+**Anonymous** As Boolean
   For [[FTPClientSocket]], this property controls whether the client logs in as anonymous or with an account. 
   For [[FTPServerSocket]], this property controls whether the server accepts anonymous logins.
 
-Private **DataBuffer **As MemoryBlock
+Private **DataBuffer** As MemoryBlock
   This property backs the DataStream BinaryStream created by the CreateDataStream(MemoryBlock) function. 
 
-Protected **DataFile **As FolderItem
+Protected **DataFile** As FolderItem
   This property backs the DataStream BinaryStream created by the CreateDataStream(FolderItem) function. 
 
 Protected DataLength As Int64
@@ -30,28 +30,28 @@ Protected DataStream As BinaryStream
   Represents whatever data is being sent over the data connection, be it a file or MemoryBlock, and for both client and server versions. See: CreateDataStream(FolderItem) and CreateDataStream(MemoryBlock)
 
 Protected LoginOK As Boolean
-  Set to True once the FTPClientSocket is logged in to a remote server or when the FTPServerSocket authenticates a remote user.
+  Set to True once the [[FTPClientSocket]] is logged in to a remote server or when the [[FTPServerSocket]] authenticates a remote user.
 
 Passive As Boolean
-  For both FTPClientSockets and FTPServerSockets, determines whether new data connections are initiated using the PASV command (True) or the PORT command (false).
+  For both [[FTPClientSocket]]s and [[FTPServerSocket]]s, determines whether new data connections are initiated using the PASV command (True) or the PORT command (false).
 
 Password As String
-  For FTPClientSockets, the password to be sent to the remote server. For FTPServerSockets, this property represents the password sent by the remote client.
+  For [[FTPClientSocket]]s, the password to be sent to the remote server. For [[FTPServerSocket]]s, this property represents the password sent by the remote client.
 
 Protected PASVAddress As String
   Returns the IP and port of the DataSocket in FTP notation i.e. (IP1,IP2,IP3,IP4,Port1,Port2). Works also for PORT addresses.
 
 Protected ServerFeatures() As String
-  Stores a string array representing the featureset of the server. For FTPClientSockets the server is the remote server; for FTPServerSockets the server is the FTPServerSocket itself.
+  Stores a string array representing the featureset of the server. For [[FTPClientSocket]]s the server is the remote server; for [[FTPServerSocket]]s the server is the [[FTPServerSocket]] itself.
 
 Protected ServerType As String
-  Stores a string representing the type of the server (i.e. the output of the SYST command.) For FTPClientSockets the server is the remote server; for FTPServerSockets the server is the FTPServerSocket itself.
+  Stores a string representing the type of the server (i.e. the output of the SYST command.) For [[FTPClientSocket]]s the server is the remote server; for [[FTPServerSocket]]s the server is the [[FTPServerSocket]] itself.
 
 Protected TransferInProgress As Boolean
   This property is True if the DataSocket is open and being written to.
 
 Username As String
-    For FTPClientSockets, the username to be sent to the remote server. For FTPServerSockets, this property represents the username sent by the remote client.
+    For [[FTPClientSocket]]s, the username to be sent to the remote server. For [[FTPServerSocket]]s, this property represents the username sent by the remote client.
 
 
 ### Methods
@@ -59,7 +59,7 @@ Protected Close()
   Closes the socket.
 
 Protected Connect()
-  Connects the control connection to the remote server. FTPClientSockets only (See FTPSocket.Listen for FTPServerSockets.)
+  Connects the control connection to the remote server. [[FTPClientSocket]]s only (See FTPSocket.Listen for [[FTPServerSocket]]s.)
 
 Private CreateDataSocket(PASVParams As String = "")
   Creates a new TCPSocket and assigns it to FTPSocket.DataSocket. PASVParams can be the IP and port to connect to, in FTP notation i.e. (IP1,IP2,IP3,IP4,Port1,Port2).
@@ -83,4 +83,4 @@ Protected FTPLog(LogLine As String)
   Raises the FTPLog event.
 
 Protected Listen()
-  Listens for connections to the control connection. FTPServerSockets only (See FTPSocket.Connect for FTPClientSockets.)
+  Listens for connections to the control connection. [[FTPServerSocket]]s only (See FTPSocket.Connect for [[FTPClientSocket]]s.)
