@@ -1,5 +1,9 @@
 The [FTPClientSocket](https://github.com/charonn0/RB-FTP/blob/master/FTP%20Sockets/FTPClientSocket.rbbas) provides an FTP client. Its public methods correspond to common FTP verbs. It is subclassed from [[FTPSocket]].
 
+When an FTP control connection is established, the client waits for the server to
+initiate the FTP handshake. Once the handshake is completed, the **Connected** event is
+raised and commands may be sent to the server.
+
 ## Methods
 **ABOR()**
   Abort the current operation.
