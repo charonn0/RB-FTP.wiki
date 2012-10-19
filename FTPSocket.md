@@ -141,7 +141,7 @@ Const **LocalMode** = 3
 
 Const **PortalMode** = -1
 
-Structure **FTPListEntry**
+Structure **FTPListEntry** 
   Contains information parsed from a LIST command result.
 
 Protected Structure **FTPVerb**
