@@ -1,104 +1,102 @@
-{:toc}
-
-The [FTPClientSocket](https://github.com/charonn0/RB-FTP/blob/master/FTP%20Sockets/FTPClientSocket.rbbas) provides an FTP client. Its public methods correspond to common FTP verbs. It is subclassed from [[FTPSocket]].
+The [FTPClientSocket https://github.com/charonn0/RB-FTP/blob/master/FTP%20Sockets/FTPClientSocket.rbbas] provides an FTP client. Its public methods correspond to common FTP verbs. It is subclassed from [[FTPSocket]].
 
 When an FTP control connection is established, the client waits for the server to
-initiate the FTP handshake. Once the handshake is completed, the **Connected** event is
+initiate the FTP handshake. Once the handshake is completed, the '''Connected''' event is
 raised and commands may be sent to the server.
 
-## Methods 
+==Methods==
 
-**ABOR()**
+===ABOR()===
   Abort the current operation.
 
-**APPE(RemoteFileName As String, LocalFile As FolderItem, Mode As Integer = 1)**
+===APPE(RemoteFileName As String, LocalFile As FolderItem, Mode As Integer = 1)===
   Like STOR, but appending the data at the current file pointer.
 
-**CDUP()**
+===CDUP()===
   Changes to the remote parent directory (same as CWD(".."))
 
-**Close()**
+===Close()===
   Closes the control connection.
 
-**Connect()**
+===Connect()===
   Connects the FTPClientSocket to a remote server.
 
-**CWD()**
+===CWD()===
   Sets FTPClient.CurrentDirectory to the current remote working directory.
 
-**DELE(RemoteFileName As String)**
+===DELE(RemoteFileName As String)===
   Deletes the specified remote file.
 
-Protected **DoVerb(Verb As String, Params As String = "")**
+Protected ===DoVerb(Verb As String, Params As String = "")===
   Used by the Verb methods.
 
-**FEAT()**
+===FEAT()===
   Requests the server features list from the remote server.
 
-Private **InsertVerb(Verb As String, Params As String = "")**
+===InsertVerb(Verb As String, Params As String = "")===
   Like DoVerb, but bypassing the PendingVerbs() list.
 
-**List(TargetDirectory As String = "")**
+===List(TargetDirectory As String = "")===
   Retrieves a directory listing for the specified directory or the CWD if no directory is specified.
 
-**MDTM(RemoteFileName As String)**
+===MDTM(RemoteFileName As String)===
   Retrieves the modification time of the specified remote file.
 
-**MKD(NewDirectoryName As String)**
+===MKD(NewDirectoryName As String)===
   Create a new directory relative to the CWD.
 
-**NLST(TargetDirectory As String = "")**
+===NLST(TargetDirectory As String = "")===
   Like LIST, but for file names only.
 
-**NOOP()**
+===NOOP()===
   No-operation. This verb does nothing but keep the connection alive.
 
-Private **ParseResponse(Data As String)**
+===ParseResponse(Data As String)===
   This is the main logic of the FTP client, parsing responses from the server and queues appropriate commands.
 
-**PASV()**
+===PASV()===
   Initiates a passive connection to the server, this is the most common way of using FTP these days. See also FTPSocket.Passive
 
-**PORT(PortNumber As Integer)**
+===PORT(PortNumber As Integer)===
   Initiates an active connection to the server, this is an uncommon way of using FTP these days. See also FTPSocket.Passive, FTPClientSocket.PASV.
 
-**PWD()**
+===PWD()===
   Retrieves the current remote working directory and stores it in FTPClientSocket.CurrentDirectory.
 
-**QUIT()**
+===QUIT()===
   Gracefully ends the connection to the remote server.
 
-**Rename(OriginalName As String, NewName As String)**
+===Rename(OriginalName As String, NewName As String)===
   Renames the remote file called OriginalName to NewName.
 
-**REST(StartPosition As Int64 = 0)**
+===REST(StartPosition As Int64 = 0)===
   Reset the remote file's file pointer to the specified StartPosition. Used in conjunction with FTPClientSocket.APPE.
 
-**RETR(RemoteFileName As String, SaveTo As FolderItem, Mode As Integer = 1)**
+===RETR(RemoteFileName As String, SaveTo As FolderItem, Mode As Integer = 1)===
   Retrieves the specified remote file and stores it in the specified local FolderItem. Mode is the transfer mode; See the constants of the FTPSocket class for Modes.
 
-**RMD(RemovedDirectoryName As String)**
+===RMD(RemovedDirectoryName As String)===
   Deletes the specified remote directory.
 
-**SIZE(RemoteFileName As String)**
+===SIZE(RemoteFileName As String)===
   Retrieves the size of the specified remote file, in bytes, and stores it in FTPSocket.DataLength.
 
-**STAT(RemoteFileName As String = "")**
+===STAT(RemoteFileName As String = "")===
   Retrieves the status of the specified remote file.
 
-**STOR(RemoteFileName As String, LocalFile As FolderItem, Mode As Integer = 1)**
+===STOR(RemoteFileName As String, LocalFile As FolderItem, Mode As Integer = 1)===
   Uploads the specified LocalFile to the remote server using RemoteFileName. Mode is the transfer mode; See the constants of the FTPSocket class for Modes.
 
-**SYST()**
+===SYST()===
   Retrieves the system type of the remote server and stores it in FTPSocket.ServerType.
 
-**TYPE(Assigns TransferType As Integer)**
+===TYPE(Assigns TransferType As Integer)===
   Sets the data connection to the specified transfer type/mode. See the constants of the FTPSocket class for Modes.
 
-Private **UploadDispatchHandler(Sender As Timer)**
+===UploadDispatchHandler(Sender As Timer)===
   Handles the Action event of the FTPClientSocket.UploadDispatchTimer Timer. Used in uploading.
 
-Private **VerbDispatchHandler(Sender As Timer)**
+===VerbDispatchHandler(Sender As Timer)===
   Handles the Action event of the FTPClientSocket.VerbDispatchTimer Timer. Used in queuing and issuing commands.
 
 
