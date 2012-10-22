@@ -4,7 +4,8 @@ When an FTP control connection is established, the client waits for the server t
 initiate the FTP handshake. Once the handshake is completed, the **Connected** event is
 raised and commands may be sent to the server.
 
-## Methods
+## Methods 
+[](#ABOR)
 **ABOR()**
   Abort the current operation.
 
