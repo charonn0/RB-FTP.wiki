@@ -84,47 +84,61 @@ Encodes embedded special-meaning characters in file paths.
 Returns a human-readable message corresponding to the LastErrorCode of the passed SocketCore subclass.
 
 ==Class Properties==
-===Anonymous=== As Boolean
+===Anonymous===
+Boolean.
 For [[FTPClientSocket]], this property controls whether the client logs in as anonymous or with an account. 
 For [[FTPServerSocket]], this property controls whether the server accepts anonymous logins.
 
-Private===DataBuffer=== As MemoryBlock
+===DataBuffer===
+MemoryBlock.
 This property backs the DataStream BinaryStream created by the CreateDataStream(MemoryBlock) function. 
 
-===DataFile=== As FolderItem
+===DataFile===
+FolderItem.
 This property backs the DataStream BinaryStream created by the CreateDataStream(FolderItem) function. 
 
-===DataLength=== As Int64
+===DataLength===
+Integer.
 This property represents the length, in bytes, of the DataBuffer or the DataFile properties, depending on which version of CreateDataStream was most recently called.
 
-===DataSocket=== As TCPSocket
+===DataSocket===
+TCPSocket.
 This property represents the transient data connection of the FTP session. Call CreateDataSocket to create a new data socket.
 
-===DataStream=== As BinaryStream
+===DataStream===
+BinaryStream.
 Represents whatever data is being sent over the data connection, be it a file or MemoryBlock, and for both client and server versions. See: CreateDataStream(FolderItem) and CreateDataStream(MemoryBlock)
 
-===LoginOK=== As Boolean
+===LoginOK===
+Boolean.
 Set to True once the [[FTPClientSocket]] is logged in to a remote server or when the [[FTPServerSocket]] authenticates a remote user.
 
-===Passive=== As Boolean
+===Passive=== 
+Boolean.
 For both [[FTPClientSocket|FTPClientSockets]] and [[FTPServerSocket|FTPServerSockets]], determines whether new data connections are initiated using the PASV command (True) or the PORT command (false).
 
-===Password As String===
+===Password===
+String.
 For [[FTPClientSocket|FTPClientSockets]], the password to be sent to the remote server. For [[FTPServerSocket|FTPServerSockets]], this property represents the password sent by the remote client.
 
-===PASVAddress As String===
+===PASVAddress===
+String.
 Returns the IP and port of the DataSocket in FTP notation i.e. (IP1,IP2,IP3,IP4,Port1,Port2). Works also for PORT addresses.
 
-===ServerFeatures() As String===
+===ServerFeatures()===
+String array.
 Stores a string array representing the featureset of the server. For [[FTPClientSocket|FTPClientSockets]] the server is the remote server; for [[FTPServerSocket|FTPServerSockets]] the server is the [[FTPServerSocket]] itself.
 
-===ServerType As String===
+===ServerType===
+String.
 Stores a string representing the type of the server (i.e. the output of the SYST command.) For [[FTPClientSocket|FTPClientSockets]] the server is the remote server; for [[FTPServerSocket|FTPServerSockets]] the server is the [[FTPServerSocket]] itself.
 
-===TransferInProgress=== As Boolean
+===TransferInProgress===
+Boolean.
 This property is True if the DataSocket is open and being written to.
 
-===Username As String===
+===Username===
+String.
 For [[FTPClientSocket|FTPClientSockets]], the username to be sent to the remote server. For [[FTPServerSocket|FTPServerSockets]], this property represents the username sent by the remote client.
 
 ==Class Constants and Structures==
