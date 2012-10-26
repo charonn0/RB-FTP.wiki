@@ -6,8 +6,8 @@ client or server flavor. Other non-socket data which is used in both clients and
 servers are also dealt with in FTPSocket.
 
 This class is not intended to be used except as the superclass of another TCPSocket 
-that handles protocol layer stuff via the DataAvailable event and Write, WriteData,
-Read, and ReadData methods.
+that handles protocol layer stuff via the DataAvailable event and [[FTPSocket#wiki-writeCommand_As_String|Write]], [[FTPSocket#wiki-WriteDataData_As_String|WriteData]],
+[[FTPSocket#wiki-Read_As_String|Read]], and [[FTPSocket#wiki-ReadData_As_String|ReadData]] methods.
 
 ==Class Methods==
 ===Close()===
@@ -91,11 +91,11 @@ For [[FTPServerSocket]], this property controls whether the server accepts anony
 
 ===DataBuffer===
 MemoryBlock.
-This property backs the DataStream BinaryStream created by the CreateDataStream(MemoryBlock) function. 
+This property backs the DataStream BinaryStream created by the [[FTPSocket#wiki-CreateDataStreamBuffer_As_MemoryBlock|CreateDatastream(MemoryBlock)]] function. 
 
 ===DataFile===
 FolderItem.
-This property backs the DataStream BinaryStream created by the CreateDataStream(FolderItem) function. 
+This property backs the DataStream BinaryStream created by the [[FTPSocket#wiki-CreateDataStreamBuffer_As_FolderItem|CreateDatastream(FolderItem)]] function. 
 
 ===DataLength===
 Integer.
