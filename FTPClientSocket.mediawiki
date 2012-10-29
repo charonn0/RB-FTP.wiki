@@ -27,7 +27,7 @@ Sets FTPClient.CurrentDirectory to the current remote working directory.
 ===DELE(RemoteFileName As String)===
 Deletes the specified remote file.
 
-Protected ===DoVerb(Verb As String, Params As String = "")===
+===DoVerb(Verb As String, Params As String = "")===
 Used by the Verb methods.
 
 ===FEAT()===
