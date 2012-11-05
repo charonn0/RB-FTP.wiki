@@ -93,9 +93,6 @@ Retrieves the system type of the remote server and stores it in FTPSocket.Server
 ===TYPE(Assigns TransferType As Integer)===
 Sets the data connection to the specified transfer type/mode. See the constants of the FTPSocket class for Modes.
 
-===UploadDispatchHandler(Sender As Timer)===
-Handles the Action event of the FTPClientSocket.UploadDispatchTimer Timer. Used in uploading.
-
 ===VerbDispatchHandler(Sender As Timer)===
 Handles the Action event of the FTPClientSocket.VerbDispatchTimer Timer. Used in queuing and issuing commands.
 
