@@ -21,8 +21,8 @@ Closes the control connection.
 ===Connect()===
 Connects the FTPClientSocket to a remote server.
 
-===CWD()===
-Sets FTPClient.WorkingDirectory to the current remote working directory.
+===CWD(NewDirectory As String)===
+Changes the remote directory to the specified directory name. On success, updates the WorkingDirectory property.
 
 ===DELE(RemoteFileName As String)===
 Deletes the specified remote file.
