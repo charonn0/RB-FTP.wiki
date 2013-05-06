@@ -62,7 +62,7 @@ Initiates a passive connection to the server, this is the most common way of usi
 Initiates an active connection to the server, this is an uncommon way of using FTP these days. See also FTPSocket.Passive, FTPClientSocket.PASV.
 
 ===PWD()===
-Retrieves the current remote working directory and stores it in FTPClientSocket.CurrentDirectory.
+Retrieves the current remote working directory and stores it in FTPClientSocket.WorkingDirectory.
 
 ===QUIT()===
 Gracefully ends the connection to the remote server.
