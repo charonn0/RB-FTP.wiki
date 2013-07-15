@@ -1,3 +1,6 @@
-* [[FTPClientSocket]]
-* [[FTPServerSocket]]
-* [[FTPSocket]]
+This project implements both sides of an FTP connection, client and server. 
+Since FTP as a specification has so many disjoint implementations, the FileZilla implementation is used as the reference implementation of this project. A feature of this project is declared to be in working order if it works when connected to a FileZilla server or client (as the case may be).
+
+* [[FTPSocket]] This class implements a basic FTP connection. 
+* [[FTPClientSocket]] Subclasses FTPSocket, implements an FTP client socket.
+* [[FTPServerSocket]] Subclasses FTPSocket, implements an FTP server socket. The FTPServerSocket works well when combined with a ServerSocket.
