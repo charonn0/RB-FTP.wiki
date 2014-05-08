@@ -6,6 +6,8 @@ raised and commands may be sent to the server.
 
 You may queue up as many FTP commands as are needed, they will be executed one-at-a-time. The next command is not sent until a response from the server is received for the current command. 
 
+FTP Protocol logic is located in the `FTP.Client.ParseResponse` method.
+
 ## Methods
 * `ABOR()` Abort the current operation.
 * `APPE(RemoteFileName As String, LocalFile As FolderItem, Mode As Integer = 1)` Like STOR, but appending the data at the current file pointer.
