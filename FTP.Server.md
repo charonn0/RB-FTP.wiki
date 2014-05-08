@@ -8,7 +8,7 @@ FTP Protocol logic is located in the `FTP.Server.ParseVerb` method.
 * `Close()` Closes the control connection.
 * `DoResponse(Code As Integer, Params As String = "")` Transmits the FTP message code and option parameters to the client.
 * `FileListing(Directory As FolderItem, NamesOnly As Boolean = False) As String` Creates a directory listing for the specified directory. If NamesOnly=False, then then
-the returned listing is in [http://cr.yp.to/ftp/list/eplf.html EPLF format], otherwise only a CRLF-delimited list a file/directory names is returned.
+the returned listing is in [EPLF format](http://cr.yp.to/ftp/list/eplf.html), otherwise only a CRLF-delimited list a file/directory names is returned.
 * `FindFile(Name As String, AllowNonExistant As Boolean = False) As FolderItem` Locates the requested file or directory within the socket's WorkingDirectory or RootDirectory. Returns a folderitem corresponding to the found item, or Nil if none are found. If `AllowNonexistant=True`, the returned FolderItem(if any) is not guaranteed to exist on disk.
 * `Listen()` Opens the socket and listens for incoming client requests.
 
