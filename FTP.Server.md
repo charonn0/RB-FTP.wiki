@@ -1,8 +1,8 @@
-The [https://github.com/charonn0/RB-FTP/blob/master/FTP%20Sockets/FTP.Server.rbbas FTP.Server] provides an FTP server. It is subclassed from [[FTP.Connection]].
+The FTP.Server provides an FTP server. It is subclassed from [[FTP.Connection]].
 
 When an FTP control connection is established, the the server transmits the FTP handshake. Once the handshake is completed, the '''Connected''' event is raised and commands may be sent by the client.
 
-FTP Protocol logic is located in the ''FTP.Server.ParseVerb'' method.
+FTP Protocol logic is located in the `FTP.Server.ParseVerb` method.
 
 ## Methods
 * `Close()` Closes the control connection.
