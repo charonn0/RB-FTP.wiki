@@ -1,5 +1,5 @@
 This class provides both the control and data connections for a given FTP session.
-[[FTP.Client]] and [[FTP.Server]] are subclassed from FTP.Connection. 
+* [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Client](https://github.com/charonn0/RB-FTP/wiki/FTP.Client) and * [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Client](https://github.com/charonn0/RB-FTP/wiki/FTP.Server) are subclassed from FTP.Connection. 
 
 FTP.Connection should only know about the connections themselves without needing to know whether it's a 
 client or server flavor. Other non-socket data which is used in both clients and servers are also dealt with in FTP.Connection.
@@ -13,7 +13,7 @@ that handles protocol layer stuff via the DataAvailable event and [[FTP.Connecti
 Closes the socket.
 
 ===Connect()===
-Connects the control connection to the remote server. [[FTP.ClientSocket|FTP.ClientSockets]] only (See FTPSocket.Listen for [[FTP.Server|FTP.Servers]].)
+Connects the control connection to the remote server. FTP.Client only (See FTPSocket.Listen for FTP.Server.)
 
 ===CreateDataSocket(PASVParams As String = "")===
 Creates a new TCPSocket and assigns it to FTPSocket.DataSocket. PASVParams can be the IP and port to connect to, in FTP notation i.e. (IP1,IP2,IP3,IP4,Port1,Port2).
@@ -37,7 +37,7 @@ Handles errors for both the data and control connections.
 Raises the FTPLog event.
 
 ===Listen()===
-Listens for connections to the control connection. [[FTP.Server|FTP.Servers]] only (See FTPSocket.Connect for [[FTP.ClientSocket|FTP.ClientSockets]].)
+Listens for connections to the control connection. FTP.Server only (See FTPSocket.Connect for FTP.Client.)
 
 ===Read() As String===
 Reads the entire contents of the control connection's buffer.
@@ -85,8 +85,8 @@ Returns a human-readable message corresponding to the LastErrorCode of the passe
 ==Class Properties==
 ===Anonymous===
 Boolean.
-For [[FTP.ClientSocket]], this property controls whether the client logs in as anonymous or with an account. 
-For [[FTP.Server]], this property controls whether the server accepts anonymous logins.
+For [[FTP.Client]], this property controls whether the client logs in as anonymous or with an account. 
+For * [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Client](https://github.com/charonn0/RB-FTP/wiki/FTP.Server), this property controls whether the server accepts anonymous logins.
 
 ===DataBuffer===
 MemoryBlock.
@@ -110,15 +110,15 @@ Represents whatever data is being sent over the data connection, be it a file or
 
 ===LoginOK===
 Boolean.
-Set to True once the [[FTP.ClientSocket]] is logged in to a remote server or when the [[FTP.Server]] authenticates a remote user.
+Set to True once the [[FTP.Client]] is logged in to a remote server or when the * [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Client](https://github.com/charonn0/RB-FTP/wiki/FTP.Server) authenticates a remote user.
 
 ===Passive=== 
 Boolean.
-For both [[FTP.ClientSocket|FTP.ClientSockets]] and [[FTP.Server|FTP.Servers]], determines whether new data connections are initiated using the PASV command (True) or the PORT command (false).
+For both FTP.Client and FTP.Server, determines whether new data connections are initiated using the PASV command (True) or the PORT command (false).
 
 ===Password===
 String.
-For [[FTP.ClientSocket|FTP.ClientSockets]], the password to be sent to the remote server. For [[FTP.Server|FTP.Servers]], this property represents the password sent by the remote client.
+For FTP.Client, the password to be sent to the remote server. For FTP.Server, this property represents the password sent by the remote client.
 
 ===PASVAddress===
 String.
@@ -126,11 +126,11 @@ Returns the IP and port of the DataSocket in FTP notation i.e. (IP1,IP2,IP3,IP4,
 
 ===ServerFeatures()===
 String array.
-Stores a string array representing the featureset of the server. For [[FTP.ClientSocket|FTP.ClientSockets]] the server is the remote server; for [[FTP.Server|FTP.Servers]] the server is the [[FTP.Server]] itself.
+Stores a string array representing the featureset of the server. For FTP.Client the server is the remote server; for FTP.Server the server is the * [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Client](https://github.com/charonn0/RB-FTP/wiki/FTP.Server) itself.
 
 ===ServerType===
 String.
-Stores a string representing the type of the server (i.e. the output of the SYST command.) For [[FTP.ClientSocket|FTP.ClientSockets]] the server is the remote server; for [[FTP.Server|FTP.Servers]] the server is the [[FTP.Server]] itself.
+Stores a string representing the type of the server (i.e. the output of the SYST command.) For FTP.Client the server is the remote server; for FTP.Server the server is the * [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Client](https://github.com/charonn0/RB-FTP/wiki/FTP.Server) itself.
 
 ===TransferInProgress===
 Boolean.
@@ -138,4 +138,4 @@ This property is True if the DataSocket is open and being written to.
 
 ===Username===
 String.
-For [[FTP.ClientSocket|FTP.ClientSockets]], the username to be sent to the remote server. For [[FTP.Server|FTP.Servers]], this property represents the username sent by the remote client.
+For FTP.Client, the username to be sent to the remote server. For FTP.Server, this property represents the username sent by the remote client.
