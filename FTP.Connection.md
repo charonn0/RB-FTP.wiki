@@ -1,5 +1,4 @@
-This class provides both the control and data connections for a given FTP session.
-* [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Client](https://github.com/charonn0/RB-FTP/wiki/FTP.Client) and [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Server](https://github.com/charonn0/RB-FTP/wiki/FTP.Server) are subclassed from FTP.Connection. 
+This class provides both the control and data connections for a given FTP session. [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Client](https://github.com/charonn0/RB-FTP/wiki/FTP.Client) and [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Server](https://github.com/charonn0/RB-FTP/wiki/FTP.Server) are subclassed from FTP.Connection. 
 
 FTP.Connection should only know about the connections themselves without needing to know whether it's a 
 client or server flavor. Other non-socket data which is used in both clients and servers are also dealt with in FTP.Connection.
