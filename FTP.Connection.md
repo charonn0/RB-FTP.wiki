@@ -15,7 +15,7 @@ that handles protocol layer stuff via the DataAvailable event and `Write`, `Tran
 * [`FTPLog`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.FTPLog)
 * [`Listen`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Listen)
 * [`Read`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Read)
-* [GetData`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.GetData)
+* [`GetData`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.GetData)
 * [`Write`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Write)
 * [`TransmitData`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.TransmitData)
 
