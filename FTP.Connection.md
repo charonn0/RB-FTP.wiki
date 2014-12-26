@@ -7,7 +7,7 @@ This class is not intended to be used except as the superclass of another TCPSoc
 that handles protocol layer stuff via the DataAvailable event and `Write`, `TransmitData`, `Read`, and `GetData` methods.
 
 ## Class Methods
-* `[Close()](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Close)`
+* [Close()](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Close)
 * `Connect()` Connects the control connection to the remote server. FTP.Client only (See `Listen` for FTP.Server.)
 
 * `CreateDataSocket(PASVParams As String = "")` Creates a new TCPSocket and assigns it to FTPSocket.DataSocket. PASVParams can be the IP and port to connect to, in FTP notation i.e. (IP1,IP2,IP3,IP4,Port1,Port2).
