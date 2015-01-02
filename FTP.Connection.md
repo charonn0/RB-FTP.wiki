@@ -25,9 +25,9 @@ that handles protocol layer stuff via the `DataAvailable` event and `Write`, `Tr
 * [`TransmitData`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.TransmitData)
 
 ## Class Properties
-* [`Anonymous`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Anonymous] As Boolean
-* [`LoginOK`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.LoginOK] As Boolean
-* [`Passive`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Passive] As Boolean
-* [`Password``](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Password] As String
-* [`PASVAddress`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.PASVAddress] As String
-* [`Username`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Username] As String
+* [`Anonymous`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Anonymous) As Boolean
+* [`LoginOK`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.LoginOK) As Boolean
+* [`Passive`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Passive) As Boolean
+* [`Password``](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Password) As String
+* [`PASVAddress`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.PASVAddress) As String
+* [`Username`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Username) As String
