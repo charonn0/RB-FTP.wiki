@@ -14,9 +14,6 @@ that handles protocol layer stuff via the `DataAvailable` event and `Write`, `Tr
 ## Class Methods
 * [`Close`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Close)
 * [`Connect`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Connect)
-* [`CreateDataSocket`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.CreateDataSocket)
-* [`CreateDataStream`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.CreateDataStream)
-* [`Destructor`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Destructor)
 * [`FTPLog`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.FTPLog)
 * [`Listen`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Listen)
 * [`Read`](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Read)
