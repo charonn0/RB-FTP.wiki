@@ -1,6 +1,7 @@
 ##Class declaration
 ```vbnet
    Class FTP.Connection
+   Inherits TCPSocket
 ```
 ##Notes
 This class provides both the control and data connections for a given FTP session. [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Client](https://github.com/charonn0/RB-FTP/wiki/FTP.Client) and [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Server](https://github.com/charonn0/RB-FTP/wiki/FTP.Server) are subclassed from FTP.Connection. 
