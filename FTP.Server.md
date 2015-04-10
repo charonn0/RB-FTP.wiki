@@ -11,11 +11,9 @@ When an FTP control connection is established, the the server transmits the FTP 
 FTP Protocol logic is located in the `FTP.Server.ParseVerb` method.
 
 ## Class Methods
-* [`Close`](https://github.com/charonn0/RB-FTP/wiki/FTP.Server.Close)
 * [`DoResponse`](https://github.com/charonn0/RB-FTP/wiki/FTP.Server.DoResponse)
 * [`FileListing`](https://github.com/charonn0/RB-FTP/wiki/FTP.Server.FileListing)
 * [`FindFile`](https://github.com/charonn0/RB-FTP/wiki/FTP.Server.FindFile)
-* [`Listen`](https://github.com/charonn0/RB-FTP/wiki/FTP.Server.Listen)
 
 ## Class Properties
 * [`AllowWrite`](https://github.com/charonn0/RB-FTP/wiki/FTP.Server.AllowWrite)
