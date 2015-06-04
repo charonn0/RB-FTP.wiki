@@ -6,8 +6,6 @@
 ```
 
 ##Notes
-The server path for the current working directory.
+The path relative to the [`RootDirectory`](https://github.com/charonn0/RB-FTP/wiki/FTP.Server.RootDirectory) for the current working directory.
 
-##See also
-* [RootDirectory](https://github.com/charonn0/RB-FTP/wiki/FTP.Server.RootDirectory)
 
