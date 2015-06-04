@@ -9,34 +9,34 @@ You may queue up as many FTP commands as are needed, they will be executed one-a
 FTP Protocol logic is located in the `FTP.Client.ParseResponse` method.
 
 ## Methods
-* `ABOR()` Abort the current operation.
-* `APPE(RemoteFileName As String, LocalFile As FolderItem, Mode As Integer = 1)` Like STOR, but appending the data at the current file pointer.
-* `CDUP()` Changes to the remote parent directory (same as CWD(".."))
-* `Close()` Closes the control connection.
-* `Connect()` Connects the FTP.Client to a remote server.
-* `CWD(NewDirectory As String)` Changes the remote directory to the specified directory name. On success, updates the WorkingDirectory property.
-* `DELE(RemoteFileName As String)` Deletes the specified remote file.
-* `DoVerb(Verb As String, Params As String = "", HighPriority As Boolean = False)` Adds a verb to the list of pending verbs. If HighPriority=True then the verb is added at the top of the list; if false, the verb is added at the end of the list.
-* `FEAT()` Requests the server features list from the remote server.
-* `List(TargetDirectory As String = "")` Retrieves a directory listing for the specified directory or the CWD if no directory is specified.
-* `MDTM(RemoteFileName As String)` Retrieves the modification time of the specified remote file.
-* `MKD(NewDirectoryName As String)` Create a new directory relative to the CWD.
-* `NLST(TargetDirectory As String = "")` Like LIST, but for file names only.
-* `NOOP()` No-operation. This verb does nothing but keep the connection alive.
-* `ParseResponse(Data As String)` This is the main logic of the FTP client, parsing responses from the server and queues appropriate commands.
-* `PASV()` Initiates a passive connection to the server, this is the most common way of using FTP these days. See also FTP.Connection.Passive
-* `PORT(PortNumber As Integer)` Initiates an active connection to the server, this is an uncommon way of using FTP these days. See also FTP.Connection.Passive, FTP.Client.PASV.
-* `PWD()` Retrieves the current remote working directory and stores it in FTP.Client.WorkingDirectory.
-* `QUIT()` Gracefully ends the connection to the remote server.
-* `Rename(OriginalName As String, NewName As String)` Renames the remote file called OriginalName to NewName.
-* `REST(StartPosition As Int64 = 0)` Reset the remote file's file pointer to the specified StartPosition. Used in conjunction with FTP.Client.APPE.
-* `RETR(RemoteFileName As String, SaveTo As FolderItem, Mode As Integer = 1)` Retrieves the specified remote file and stores it in the specified local FolderItem. Mode is the transfer mode; See the constants of the FTP.Connection class for Modes.
-* `RMD(RemovedDirectoryName As String)` Deletes the specified remote directory.
-* `SIZE(RemoteFileName As String)` Retrieves the size of the specified remote file, in bytes, and stores it in FTP.Connection.DataLength.
-* `STAT(RemoteFileName As String = "")` Retrieves the status of the specified remote file.
-* `STOR(RemoteFileName As String, LocalFile As FolderItem, Mode As Integer = 1)` Uploads the specified LocalFile to the remote server using RemoteFileName. Mode is the transfer mode; See the constants of the FTP.Connection class for Modes.
-* `SYST()` Retrieves the system type of the remote server and stores it in FTP.Connection.ServerType.
-* `TYPE(Assigns TransferType As Integer)` Sets the data connection to the specified transfer type/mode. See the constants of the FTP.Connection class for Modes.
-* `VerbDispatchHandler(Sender As Timer)` Handles the Action event of the FTP.Client.VerbDispatchTimer Timer. Used in queuing and issuing commands.
+* [`ABOR`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.ABOR)
+* [`APPE`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.APPE)
+* [`CDUP`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.CDUP)
+* [`Close`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.Close)
+* [`Connect`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.Connect)
+* [`CWD`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.CWD)
+* [`DELE`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.DELE)
+* [`DoVerb`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.DoVerb)
+* [`FEAT`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.FEAT)
+* [`List`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.List)
+* [`MDTM`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.MDTM)
+* [`MKD`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.MKD)
+* [`NLST`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.NLST)
+* [`NOOP`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.NOOP)
+* [`ParseResponse`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.ParseResponse)
+* [`PASV`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.PASV)
+* [`PORT`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.PORT)
+* [`PWD`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.PWD)
+* [`QUIT`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.QUIT)
+* [`Rename`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.Rename)
+* [`REST`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.REST)
+* [`RETR`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.RETR)
+* [`RMD`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.RMD)
+* [`SIZE`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.SIZE)
+* [`STAT`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.STAT)
+* [`STOR`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.STOR)
+* [`SYST`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.SYST)
+* [`TYPE`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.TYPE)
+* [`VerbDispatchHandler`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.VerbDispatchHandler)
 
 
