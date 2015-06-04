@@ -6,4 +6,4 @@
 ```
 
 ##Notes
-If `True`, the client has requested UTF-8 encoding.
+If `True`, the client has requested UTF-8 mode.
