@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Protected Function Write(Command As String)
+ Protected Sub Write(Command As String)
 ```
 ##Parameters
 |Name|Type|Comment|
