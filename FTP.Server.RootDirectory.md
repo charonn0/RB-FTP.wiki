@@ -9,5 +9,5 @@
 The local root directory for the server.
 
 ##See also
-* [WorkingDirectory](https://github.com/charonn0/RB-FTP/wiki/FTP.Server.RootDirectory)
+* [WorkingDirectory](https://github.com/charonn0/RB-FTP/wiki/FTP.Server.WorkingDirectory)
 
