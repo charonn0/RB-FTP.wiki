@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-The username to be used for authenticating the user.
+The password to be used for authenticating the user.
 
 ##See also
 * [Username](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection.Username)
