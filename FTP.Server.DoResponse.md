@@ -1,3 +1,5 @@
+# [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Server](https://github.com/charonn0/RB-FTP/wiki/FTP.Server).DoResponse
+
 ##Method Signature
 ```vbnet
  Protected Sub DoResponse(Code As Integer, Params As String = "")
