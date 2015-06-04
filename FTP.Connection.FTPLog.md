@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Protected Function FTPLog(LogLine As String)
+ Protected Sub FTPLog(LogLine As String)
 ```
 ##Parameters
 |Name|Type|Comment|
