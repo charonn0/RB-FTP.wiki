@@ -6,4 +6,4 @@
 ```
 
 ##Notes
-Closes the control connection.
+Ends the session and disconnects.
