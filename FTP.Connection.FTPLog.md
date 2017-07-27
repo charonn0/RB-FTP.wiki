@@ -1,13 +1,13 @@
 # [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Connection](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection).FTPLog
 
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Sub FTPLog(LogLine As String)
 ```
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |LogLine|String|The message line to log.|
 
-##Notes
+## Notes
 Raises the FTPLog event.

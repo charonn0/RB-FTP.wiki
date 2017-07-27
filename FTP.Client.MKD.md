@@ -1,13 +1,13 @@
 # [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Client](https://github.com/charonn0/RB-FTP/wiki/FTP.Client).MKD
 
-##Method Signature
+## Method Signature
 ```vbnet
  Sub MKD(NewDirectoryName As String)
 ```
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |NewDirectoryName|String|The name of the remote directory to create.|
 
-##Notes
+## Notes
 Create a new directory relative to the CWD.

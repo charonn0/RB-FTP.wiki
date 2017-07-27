@@ -1,9 +1,9 @@
-##Class declaration
+## Class declaration
 ```vbnet
    Class FTP.Server
    Inherits FTP.Connection
 ```
-##Notes
+## Notes
 The FTP.Server class provides a FTP server session. It is subclassed from [[FTP.Connection]]. 
 
 When an FTP control connection is established, the the server transmits the FTP handshake and customizable welcome message. Once the handshake is completed, the `Connected` event is raised and commands may be sent by the client.

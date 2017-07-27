@@ -1,9 +1,9 @@
 # [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Client](https://github.com/charonn0/RB-FTP/wiki/FTP.Client).NOOP
 
-##Method Signature
+## Method Signature
 ```vbnet
  Sub NOOP()
 ```
 
-##Notes
+## Notes
 No-operation. This verb does nothing but keep the connection alive.

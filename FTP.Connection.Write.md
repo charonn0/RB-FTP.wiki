@@ -1,13 +1,13 @@
 # [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Connection](https://github.com/charonn0/RB-FTP/wiki/FTP.Connection).Write
 
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Sub Write(Command As String)
 ```
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Command|String|An FTP command.|
 
-##Notes
+## Notes
 Writes the command to the control connection.

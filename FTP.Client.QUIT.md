@@ -1,9 +1,9 @@
 # [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Client](https://github.com/charonn0/RB-FTP/wiki/FTP.Client).QUIT
 
-##Method Signature
+## Method Signature
 ```vbnet
  Sub QUIT()
 ```
 
-##Notes
+## Notes
 Gracefully ends the session with the remote server.

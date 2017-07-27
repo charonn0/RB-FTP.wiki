@@ -1,7 +1,7 @@
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Sub Listen()
 ```
 
-##Notes
+## Notes
 Listen for incoming control connections.

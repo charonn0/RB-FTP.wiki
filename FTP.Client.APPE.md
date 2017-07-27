@@ -1,11 +1,11 @@
 # [FTP](https://github.com/charonn0/RB-FTP/wiki/FTP).[Client](https://github.com/charonn0/RB-FTP/wiki/FTP.Client).APPE
 
-##Method Signature
+## Method Signature
 ```vbnet
  Sub APPE(RemoteFileName As String, LocalFile As FolderItem, Mode As Integer = 1, StartOffset As Integer = 0)
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |RemoteFileName|String|The name of the remote file.|
@@ -13,5 +13,5 @@
 |Mode|Integer|Optional. If specified, the FTP transfer mode to use.|
 |StartOffset|Integer|Optional. If specified, the position at which to begin appending.|
 
-##Notes
+## Notes
 Like [STOR](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.STOR), but appending the data at the current file pointer.
