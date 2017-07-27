@@ -15,7 +15,7 @@ FTP Protocol logic is located in the `FTP.Client.ParseResponse` method.
 * [`ParseResponse`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.ParseResponse)
 * [`VerbDispatchHandler`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.VerbDispatchHandler)
 
-##FTP command methods
+## FTP command methods
 These methods each correspond to an FTP command, or sequence of commands, to be sent to the server. All operations (except `ABOR`) are asynchronous and executed one-at-a-time in the order they are invoked.
 
 * [`ABOR`](https://github.com/charonn0/RB-FTP/wiki/FTP.Client.ABOR)
